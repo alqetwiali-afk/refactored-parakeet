@@ -1,1 +1,348 @@
-file:///C:/Users/KING/Desktop/%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%20%D8%A7%D9%84%D8%AA%D8%B9%D8%B1%D9%8A%D9%81%D9%8A%20%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D9%8A%20-%20%D8%B9%D9%84%D9%8A%20%D8%A7%D9%84%D9%82%D8%B7%D9%88%D9%8A.html
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>علي القطوي | الإرشاد والاستشارات والتدريب في ريادة الأعمال والاقتصاد الأخضر</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f4f7f5;
+      --surface: #ffffff;
+      --surface-alt: #eef4f0;
+      --text: #16241d;
+      --muted: #4e6358;
+      --primary: #1b6b48;
+      --primary-dark: #124b32;
+      --accent: #2d8f63;
+      --border: #dce7e0;
+      --shadow: 0 10px 30px rgba(22, 36, 29, 0.06);
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 70px;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.15rem;
+      color: var(--primary-dark);
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+      list-style: none;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .hero {
+      padding: 64px 0 48px;
+      background: linear-gradient(180deg, #ffffff 0%, var(--surface-alt) 100%);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--surface-alt);
+      color: var(--primary-dark);
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: clamp(1.9rem, 4vw, 2.8rem);
+      line-height: 1.3;
+      color: var(--text);
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      font-size: 1.08rem;
+      color: var(--muted);
+      max-width: 760px;
+      margin-bottom: 26px;
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.96rem;
+      transition: 0.2s ease;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--primary-dark);
+      border: 1px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background: var(--surface-alt);
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 16px;
+      margin-top: 36px;
+    }
+
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .stat-num {
+      font-size: 1.7rem;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1.2;
+    }
+
+    .stat-label {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-top: 6px;
+    }
+
+    section {
+      padding: 56px 0;
+    }
+
+    .section-title {
+      font-size: 1.65rem;
+      margin-bottom: 10px;
+      color: var(--text);
+    }
+
+    .section-sub {
+      color: var(--muted);
+      margin-bottom: 28px;
+      max-width: 720px;
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .card h3 {
+      color: var(--primary-dark);
+      margin-bottom: 10px;
+      font-size: 1.2rem;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.96rem;
+    }
+
+    .contact-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .contact-item strong {
+      display: block;
+      color: var(--primary-dark);
+      margin-bottom: 4px;
+    }
+
+    .contact-item a {
+      color: var(--text);
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    .contact-item a:hover {
+      color: var(--primary);
+    }
+
+    footer {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 24px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a href="#" class="brand">علي القطوي</a>
+      <ul class="nav-links">
+        <li><a href="#services">الخدمات</a></li>
+        <li><a href="#impact">الأثر والخبرة</a></li>
+        <li><a href="#contact">التواصل</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <span class="badge">الإرشاد • الاستشارات • التدريب</span>
+      <h1>علي القطوي — مرشد ومستشار ومدرب في ريادة الأعمال والمشاريع الصغيرة والاقتصاد الأخضر</h1>
+      <p>
+        أعمل على دعم رواد الأعمال وأصحاب المشاريع الصغيرة والناشئة عبر الإرشاد العملي وتحليل المشاريع والاستشارات والتدريب التطبيقي، مع تركيز خاص على المشاريع الخضراء والمستدامة.
+      </p>
+      <div class="actions">
+        <a href="https://wa.me/967777578260" target="_blank" rel="noopener noreferrer" class="btn btn-primary">تواصل عبر واتساب</a>
+        <a href="mailto:lalqtwy42@gmail.com" class="btn btn-secondary">مراسلة عبر البريد الإلكتروني</a>
+      </div>
+
+      <div class="stats" id="impact">
+        <div class="stat-card">
+          <div class="stat-num">15</div>
+          <div class="stat-label">إرشاد وتوجيه مباشر (6 مشاريع ريادية و9 مشاريع خضراء)</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">+200</div>
+          <div class="stat-label">رائد أعمال مستفيد من التوجيه والإرشاد أونلاين</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">5</div>
+          <div class="stat-label">مجموعات تدريبية تم تقديم التدريب لها</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <h2 class="section-title">مجالات العمل</h2>
+      <p class="section-sub">حلول عملية ومباشرة تركز على الواقع التشغيلي للمشاريع الصغيرة والناشئة ومبادرات الاقتصاد الأخضر.</p>
+      <div class="grid-3">
+        <div class="card">
+          <h3>الإرشاد والتوجيه</h3>
+          <p>تحليل المشاريع الصغيرة والناشئة، ومتابعة التحديات التشغيلية، وتوجيه رواد الأعمال لاتخاذ قرارات واقعية قابلة للتنفيذ.</p>
+        </div>
+        <div class="card">
+          <h3>الاستشارات والأعمال الخضراء</h3>
+          <p>تقديم استشارات تطوير الأعمال ودعم المشاريع الخضراء والمستدامة بما يعزز الكفاءة والاستمرارية الاقتصادية.</p>
+        </div>
+        <div class="card">
+          <h3>التدريب وبناء القدرات</h3>
+          <p>تقديم برامج تدريبية عملية للمجموعات ورواد الأعمال في تأسيس وتطوير المشاريع الصغيرة والريادية.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">التواصل المباشر</h2>
+      <p class="section-sub">للاستفسارات المهنية وطلبات الإرشاد أو الاستشارات أو التدريب:</p>
+      <div class="contact-box">
+        <div class="contact-item">
+          <strong>واتساب</strong>
+          <a href="https://wa.me/967777578260" target="_blank" rel="noopener noreferrer">777578260</a>
+        </div>
+        <div class="contact-item">
+          <strong>البريد الإلكتروني</strong>
+          <a href="mailto:lalqtwy42@gmail.com">lalqtwy42@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      © علي القطوي — الإرشاد والاستشارات والتدريب في ريادة الأعمال والمشاريع الصغيرة والاقتصاد الأخضر
+    </div>
+  </footer>
+</body>
+</html>
